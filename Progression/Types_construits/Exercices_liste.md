@@ -147,3 +147,13 @@ def cadavre_exquis(noms, verbes, complements):
     phrase = ...
     return ...
 ```
+
+Tester votre fonction en complétant l'exemple ci-dessous.
+
+```python
+n = ['Le chasseur ', 'La présidente ', 'Le lapin ', 'Pikachu ', 'La comète ', 'La licorne ']
+v = ['mange ', 'cherche ', 'entretient ', 'admire ', 'vénère ', 'admoneste ']
+c = ['la saucisse.', 'la forêt.', 'la casquette.', 'la bicyclette.', 'le micro-processeur.']
+
+cadavre_exquis(n, c,v)
+```
