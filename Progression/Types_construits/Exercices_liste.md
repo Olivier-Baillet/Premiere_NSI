@@ -103,3 +103,15 @@ ojphbqyrjffndkgwqfqvarfupklwwixekudmbspqtydkegltqvwjzfooscehpnfwvvnkrxsfakwezvol
 mpvnprcrwomddjneyrhpxmnrveibxqxcjluezypvsbfudilpjdqflsdhwucjgtusxjjcnewamoewwjhu
 '''
 ```
+Indice :
+
+Si on trouve un caractères qu’on place dans une variable `lettre`, alors :
+
+```python
+lettre = "e"
+indice = ord(lettre) - ord('a')
+>>> indice => 5
+```
+
+Permet de récupérer la position (l’indice) de la lettre :
+ `a` première lettre, `b` deuxième lettre, `e` cinquième lettre, etc.
