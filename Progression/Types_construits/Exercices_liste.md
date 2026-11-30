@@ -24,11 +24,9 @@ temp = [11, 28, -16, -18, -10, 16, 10, 16, 2, 7, 23, 22, -4, -2, 19, 16, 22, -8,
 
 Construire la liste `temp_pos` qui ne contient que les éléments positifs de `temp`.
 
-## **Exercice 4**
 
-Reprendre la fonction `diviseurs` de l'exercice 4 de la section 6.1.5 pour qu'elle **renvoie** la liste des diviseurs.
 
-## **Exercice 5 (BNS)**
+## **Exercice 4 (BNS)**
 
 Programmer la fonction `recherche`, prenant en paramètre un tableau non vide `tab` (type `list`) d'entiers et un entier `n`, et qui renvoie l'indice de la dernière occurrence de l'élément cherché. Si l'élément n'est pas présent, la fonction renvoie la longueur du tableau.
 
@@ -45,7 +43,7 @@ Exemples :
 5
 ```
 
-## **Exercice 6 : maximum d'un tableau**
+## **Exercice 5 : maximum d'un tableau**
 
 Écrire une fonction `max_tableau` qui prend un tableau `tab` (de type `list`) d'entiers strictement positifs et qui renvoie le plus grand de ces entiers.
 
@@ -60,6 +58,32 @@ assert max_tableau([]) == 0
 ```
 
 ---
+
+## **Exercice 6**
+
+On donne le tableau `m` suivant :
+
+```
+m = [[17, 71, 75, 89, 45, 10, 54, 26, 59, 47, 57, 64, 44], \
+    [67, 25, 47, 49, 28, 40, 10, 17, 77, 35, 87, 15, 68], \
+    [66, 89, 28, 43, 16, 14, 12, 21, 68, 22, 14, 18, 59], \
+    [60, 35, 30, 23, 22, 37, 49, 89, 82, 80, 85, 28, 17], \
+    [61, 42, 39, 46, 29, 38, 85, 72, 44, 60, 47, 35, 52], \
+    [44, 28, 24, 40, 71, 71, 46, 25, 78, 54, 66, 84, 52], \
+    [29, 71, 7, 38, 71, 60, 71, 60, 16, 82, 35, 39, 23], \
+    [18, 61, 38, 7, 8, 32, 67, 43, 23, 28, 29, 16, 30], \
+    [45, 30, 74, 9, 84, 78, 11, 80, 42, 64, 9, 39, 26], \
+    [78, 57, 54, 66, 57, 63, 10, 42, 61, 19, 26, 25, 53], \
+    [38, 87, 10, 64, 75, 26, 14, 68, 19, 33, 75, 50, 18], \
+    [52, 81, 24, 67, 37, 78, 17, 19, 61, 82, 57, 24, 54]]
+```
+
+
+Afficher successivement chaque ligne du tableau en respectant les règles suivantes :
+
+- si le nombre est divisible par 7, afficher , sinon afficher une espace
+- sur une même ligne, on affichera tous les symboles côte à côte, en rajoutant le paramètre `end = ''` à la fonction `print`. (*exemple :* `print('*', end = '')` )
+- on ira à la ligne à la fin de chaque ligne, par l'instruction `print()`
 
 ## **Exercice 7**
 
