@@ -116,3 +116,34 @@ Afficher successivement chaque ligne du tableau en respectant les règles suivan
 - si le nombre est divisible par 7, afficher , sinon afficher une espace
 - sur une même ligne, on affichera tous les symboles côte à côte, en rajoutant le paramètre `end = ''` à la fonction `print`. (*exemple :* `print('*', end = '')` )
 - on ira à la ligne à la fin de chaque ligne, par l'instruction `print()`
+
+
+## **Exercice 8**
+Le cadavre exquis est un « jeu qui consiste à faire composer une phrase, ou un dessin, par plusieurs personnes sans qu'aucune d'elles ne puisse tenir compte de la collaboration ou des collaborations précédentes.»
+
+Remarque : la méthode choice du module random permet de tirer au sort un élément dans un itérable non vide (et donc dans un tableau non vide). Vous pouvez exécuter plusieurs fois la cellule de code ci-dessous pour tester :
+
+```python
+from random import choice
+
+tab = ['chat', 'chien', 'cheval', 'vache', 'cochon']
+animal = choice(tab)
+animal
+```
+Compléter la fonction cadavre_exquis ci-dessous qui prend en argument :
+- un tableau de noms non vide,
+- un tableau de verbes non vide,
+- un tableau de compléments non vide,
+
+Et qui renvoie une phrase aléatoire construite selon le principe du cadavre exquis : en piochant un nom dans le tableau de noms, puis en piochant un verbe dans le tableau de verbes et enfin en piochant un complément dans le tableau de compléments.
+
+```python
+from random import choice
+
+def cadavre_exquis(noms, verbes, complements):
+    nom = ...
+    verbe = ...
+    complement = ...
+    phrase = ...
+    return ...
+```
