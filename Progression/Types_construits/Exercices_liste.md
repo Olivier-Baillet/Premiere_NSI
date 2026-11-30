@@ -135,7 +135,10 @@ Compléter la fonction cadavre_exquis ci-dessous qui prend en argument :
 - un tableau de verbes non vide,
 - un tableau de compléments non vide,
 
-Et qui renvoie une phrase aléatoire construite selon le principe du cadavre exquis : en piochant un nom dans le tableau de noms, puis en piochant un verbe dans le tableau de verbes et enfin en piochant un complément dans le tableau de compléments.
+Et qui renvoie une phrase aléatoire construite selon le principe du cadavre exquis :
+- en piochant un nom dans le tableau de noms,
+- puis en piochant un verbe dans le tableau de verbes
+- et enfin en piochant un complément dans le tableau de compléments.
 
 ```python
 from random import choice
