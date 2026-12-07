@@ -53,10 +53,6 @@ def plus_grand(pokemons: dict) -> tuple:
 
 ## **Exercice 4**
 
-Reprendre l'exercice «Le lion de Némée» (T2.1 exercice 7) et construire un dictionnaire dont les clés sont les noms des divinités et les valeurs leur «valeur» selon l'énoncé.
-
-## **Exercice 5**
-
 Voici un dictionnaire `dates` dont les clés sont des prénoms au format `str` et les valeurs des dates de naissance au format `tuple`.
 
 ```python
@@ -79,7 +75,7 @@ Par exemple, Linus est né le 28 décembre 1969.
 2. Écrire une fonction `calendrier` qui prend en paramètre un dictionnaire constitué d'entrées `nom: (jour, mois, année)` comme `dates` et qui renvoie un dictionnaire dont les clés sont les mois de l'année et les valeurs les listes des noms nés ce mois-là. Par exemple, `calendrier(dates)` doit renvoyer un dictionnaire contenant l'entrée `"juin": ["Alan", "Tim"]`.
 3. Écrire une fonction `plus_jeune` qui renvoie le nom de la personne la plus jeune du dictionnaire.
 
-## **Exercice 6**
+## **Exercice 5**
 
 Voici un dictionnaire Python:
 
@@ -91,7 +87,7 @@ dico = {'L': 'S', 'C': 'D', 'M': 'V', 'R': 'M', 'CA': 'T', 'GR': 'EP', 'HE': 'AD
 
 **À l'aide d'un parcours du dictionnaire**, créer le dictionnaire «inversé», c'est-à-dire en échangeant clés et valeurs.
 
-## **Exercice 7**
+## **Exercice 6**
 
 Ci-dessous, un célèbre texte a été écrit en [code morse](https://fr.wikipedia.org/wiki/Code_Morse_international). Décodez le!
 
@@ -146,7 +142,7 @@ texte_morse = """
 
 ---
 
-## **Exercice 8**
+## **Exercice 7**
 
 L’ARN contient le codage des protéines, composées de chaines d’acides aminés.
 
@@ -176,7 +172,7 @@ dico_gen = {
 
 Écrire une fonction `traduction` qui traduit une chaine d’ARN en protéine. On suppose que la longueur de la chaine d’ARN est un multiple de trois. Ainsi, `traduction('UUCAGUGGG')` renverra `'FSG'`.
 
-## **Exercice 9 (Épreuve pratique)**
+## **Exercice 8 (Épreuve pratique)**
 
 Écrire une fonction `min_et_max` qui prend en paramètre un tableau de nombres `tab` non vide, et qui renvoie la plus petite et la plus grande valeur du tableau sous la forme d’un dictionnaire à deux clés `min` et `max`.
 
@@ -199,7 +195,7 @@ Exemples :
 {'min': -1, 'max': -1}
 ```
 
-## **Exercice 10 (BAC) : Jour suivant au format `(jour, j, m, a)`**
+## **Exercice 9 (BAC) : Jour suivant au format `(jour, j, m, a)`**
 
 On dispose des listes `jours`, `mois` et `duree_mois` suivants :
 
