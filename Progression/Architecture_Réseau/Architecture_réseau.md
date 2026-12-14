@@ -196,19 +196,7 @@ Conclusion : les machines A et B sont sous le même sous-réseau, mais pas la ma
 - **Exercice de bac**
     
     Faire les questions **Q1.** et **Q2.** de l'exercice 5 du sujet [La Réunion J1 2022](https://glassus.github.io/terminale_nsi/T6_Annales/data/2022/2022_LeReunion_J1.pdf)
-    
-    - **Correction Q1.a.**
-        
-        Une adresse IPv4 se code à l'aide de 4 octets.
-        
-    - **Correction Q1.b.**
-        
-        Le PC3 a pour adresse `172.150.4.30 / 24`. Cela signfie que son masque, en notation CIDR, est 24. Ses 24 premiers bits sont donc à 1. Cela correspond au masque `255.255.255.0` en notation décimale.
-        
-    - **Correction Q2.**
-        
-        ![image](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/ex5LR2022.png)
-        
+
 </div>
 
 ### **2.1.3 Cohérence entre les deux explications**
@@ -333,7 +321,7 @@ L'image ci-dessous présente le résultat de la commande `ipconfig` sous Windo
     ![](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/nav1.png)
     
 
-Lors d'une utilisation classique d'un navigateur web, c'est une url mémorisable qui s'affiche, et non une adresse IP : on retient en effet plus facilement `https://www.google.com/` que `http://216.58.213.131`, qui renvoient pourtant à la même adresse. La machine qui assure ce rôle d'annuaire entre les serveurs web et leur adresse IP s'appelle un **serveur DNS**. Pour pouvoir indexer la totalité des sites internet, son rôle est structuré de manière hiérarchique. Vous trouverez des détails [ici](https://openclassrooms.com/fr/courses/857447-apprenez-le-fonctionnement-des-reseaux-tcp-ip/857163-le-service-dns)
+Lors d'une utilisation classique d'un navigateur web, c'est une url mémorisable qui s'affiche, et non une adresse IP : on retient en effet plus facilement `https://www.google.com/` que `http://216.58.213.131`, qui renvoient pourtant à la même adresse. La machine qui assure ce rôle d'annuaire entre les serveurs web et leur adresse IP s'appelle un **serveur DNS**. Pour pouvoir indexer la totalité des sites internet, son rôle est structuré de manière hiérarchique.
 
 ### **3.3.1 Rajout d'un serveur DNS**
 
