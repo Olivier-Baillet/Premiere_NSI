@@ -34,7 +34,7 @@ Ce cours a pour but de présenter la constitution classique d'un réseau, et les
 
 # 1. Premier réseau local
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 **Installation de Filius**
@@ -43,20 +43,20 @@ Installation de la version 2.10.1 pour nos machines virtuelles :
 
 - Télécharger le fichier [Filius](https://www.lernsoftware-filius.de/downloads/Setup/Filius-Setup_with-JRE-2.10.1.exe)
 - Dans un terminal ouvert dans le dossier Téléchargements, taper `sudo dpkg -i filius_2.4.0_all.deb`
-</aside>
+</div>
 
 ![](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/f1.png)
 
 Testons le `ping` de la machine `192.168.0.1` vers la machine `192.168.0.3`.
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 - **Résultat du ping**
     
     ![](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/ft1.png)
     
-</aside>
+</div>
 
 ## 1.1. La carte réseau et son adresse MAC
 
@@ -93,7 +93,7 @@ Une réponse pas si bête : avec un cable entre les deux switchs !
 
 Testons cette hypothèse en essayant de pinger la machine `192.168.1.2` depuis la machine `192.168.0.1`.
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 - **Résultat du ping**
@@ -103,11 +103,11 @@ Testons cette hypothèse en essayant de pinger la machine `192.168.1.2` depuis
     Cela ne marche pas. L'ordinateur **refuse** d'envoyer le ping vers la machine `192.168.1.2`.
     *(spoil : car elle n'est pas dans son sous-réseau)*
     
-</aside>
+</div>
 
 Temporairement, renommons la machine `192.168.1.2` en `192.168.0.33`. Testons à nouveau le ping depuis la machine `192.168.0.1`.
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 - **Résultat du ping**
@@ -116,7 +116,7 @@ Temporairement, renommons la machine `192.168.1.2` en `192.168.0.33`. Testons
     
     Cela marche. Les paquets sont bien acheminés.
     
-</aside>
+</div>
 
 **Intuition** : la notion de sous-réseau n'est pas *topologique* («il suffit de relier les ordinateurs entre eux») mais obéit à des règles numériques.
 
@@ -140,7 +140,7 @@ Dans cette configuration, 256 machines peuvent donc appartenir au même sous-ré
 - Modifions aussi le masque de `192.168.0.1` en `255.255.0.0`.
 - Testons le ping de `192.168.0.1` vers `192.168.1.2`.
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 - **Résultat du ping**
@@ -149,7 +149,7 @@ Dans cette configuration, 256 machines peuvent donc appartenir au même sous-ré
     
     Cela marche. Les deux machines appartiennent maintenant au même sous-réseau.
     
-</aside>
+</div>
 
 ### **2.1.2 Explication avancée**
 
@@ -164,14 +164,14 @@ Appelons `IP_A` et `IP_B` les adresses IP respectives des machines A et B.
 Appelons `M` le masque de sous-réseau.
 Nommons `&` l'opérateur de conjonction entre nombres binaires :
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 **Propriété**
 
 A et B appartiennent au même sous-réseau ⇔ `IP_A & M = IP_B & M`
 
-</aside>
+</div>
 
 **Exemple :**
 
@@ -190,7 +190,7 @@ Cconsidérons trois machines A, B, C d'IP respectives `192.168.129.10`, `192.1
 
 Conclusion : les machines A et B sont sous le même sous-réseau, mais pas la machine C.
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 - **Exercice de bac**
@@ -209,7 +209,7 @@ Conclusion : les machines A et B sont sous le même sous-réseau, mais pas la ma
         
         ![image](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/ex5LR2022.png)
         
-</aside>
+</div>
 
 ### **2.1.3 Cohérence entre les deux explications**
 
@@ -282,7 +282,7 @@ Dans l'onglet général, sélectionner « Routage automatique ».
 
 Ainsi configuré notre routeur peut jouer le rôle de **passerelle** entre les deux sous-réseaux.
 
-<aside>
+<div class="rappel" markdown="1">
 💡
 
 - **Test du ping entre `192.168.0.1` et `192.168.1.2`**
@@ -291,7 +291,7 @@ Ainsi configuré notre routeur peut jouer le rôle de **passerelle** entre les
     
     Cela ne marche pas. La carte réseau refuse d'envoyer les paquets car elle ne sait pas où les envoyer.
     
-</aside>
+</div>
 
 Pourquoi cet échec ? Parce que nous devons dire à chaque machine qu'une passerelle est maintenant disponible pour pouvoir sortir de son propre sous-réseau. Il faut donc aller sur la machine `192.168.0.1` et lui donner l'adresse de sa passerelle, qui est `192.168.0.254`.
 
