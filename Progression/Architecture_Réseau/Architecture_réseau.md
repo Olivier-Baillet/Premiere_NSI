@@ -42,6 +42,7 @@ Ce cours a pour but de présenter la constitution classique d'un réseau, et les
 Installation de la version 2.10.1 pour nos machines virtuelles :
 
 - Télécharger le fichier [Filius](https://www.lernsoftware-filius.de/downloads/Setup/Filius-Setup_with-JRE-2.10.1.exe)
+- Lancer le Filius et construiser la configuration suivante
 </div>
 
 ![](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/f1.png)
